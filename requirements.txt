@@ -1,0 +1,8 @@
+ streamlit
+ groq
+ duckduckgo-search
+ requests
+ nltk
+ spacy
+ tavily-python
+ python-dotenv
